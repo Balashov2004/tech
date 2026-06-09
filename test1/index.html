@@ -1,0 +1,240 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Александр Балашов — AI / Prompt Engineer</title>
+  <meta name="description" content="Портфолио Python-разработчика с фокусом на LLM, RAG, prompt engineering и AI-ассистентов." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-visual" aria-hidden="true">
+        <div class="flow flow-a">user question</div>
+        <div class="flow flow-b">retrieval</div>
+        <div class="flow flow-c">context</div>
+        <div class="flow flow-d">LLM API</div>
+        <div class="flow flow-e">quality check</div>
+        <div class="grid-lines"></div>
+      </div>
+
+      <div class="hero-content">
+        <h2 id="MyName">Балашов Александр</h2>
+        <p class="eyebrow">Python AI Developer AI / Prompt Engineering</p>
+        <h1 id="hero-title">LLM-сценарии, RAG и backend-интеграции для AI-продуктов</h1>
+        <p class="hero-text">
+          Я проектирую AI-ассистентов: настраиваю промпты, работаю с контекстом,
+          подключаю LLM через API и анализирую качество.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Смотреть проекты</a>
+          <a class="button secondary" href="#skills">Мой стек</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro" id="fit" aria-labelledby="fit-title">
+      <div class="section-heading">
+        <h2 id="fit-title">Не просто промпты, а полный контур LLM-фичи</h2>
+      </div>
+      <div class="fit-grid">
+        <article class="info-card">
+          <span class="card-index">01</span>
+          <h3>Prompt engineering</h3>
+          <p>Проработка системных инструкций, цепочек промптов и правил ответа, чтобы модель отвечала стабильно, в нужном стиле и без лишних догадок.</p>
+        </article>
+        <article class="info-card">
+          <span class="card-index">02</span>
+          <h3>RAG и контекст</h3>
+          <p>Поиск релевантных фрагментов в базе знаний, передача контекста в LLM и ограничение ответа источниками для снижения галлюцинаций.</p>
+        </article>
+        <article class="info-card">
+          <span class="card-index">03</span>
+          <h3>Python-интеграции</h3>
+          <p>API, backend-логика, логирование, обработка ответов модели, тестирование прототипов и подготовка данных для анализа качества.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experience" aria-labelledby="experience-title">
+      <div class="section-heading compact">
+        <p class="eyebrow">Мой опыт работы</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="period">2024 — 2025</div>
+          <div>
+            <h3>Prompt Engineer / Python Developer</h3>
+            <p class="muted">Прототипирование AI-агентов и LLM-сценариев</p>
+            <ul>
+              <li>Настраивал цепочки промптов и контекст для бизнес-сценариев.</li>
+              <li>Интегрировал LLM через API и обрабатывал ответы в Python.</li>
+              <li>Анализировал качество генерации, галлюцинации и стабильность ответов.</li>
+              <li>Писал скрипты для логирования, парсинга и проверки прототипов.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="period">2023</div>
+          <div>
+            <h3>Python Backend Developer</h3>
+            <p class="muted">REST API, авторизация и работа с данными</p>
+            <ul>
+              <li>Разрабатывал backend-сервисы на Django/PostgreSQL.</li>
+              <li>Работал с JWT-авторизацией и интеграционной логикой.</li>
+              <li>Закладывал базу для дальнейшей работы с API и сервисной архитектурой.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <p class="eyebrow">Проекты</p>
+        <h2 id="projects-title">Проекты, которые показывают релевантность роли</h2>
+      </div>
+      <div class="project-list">
+        <article class="project-card accent-teal">
+          <div class="project-meta">LLM / RAG / API</div>
+          <h3>Интеллектуальный чат-помощник по базе знаний</h3>
+          <p>
+            Учебный ассистент отвечал на вопросы пользователя на основе подготовленной базы знаний:
+            FAQ, инструкций и справочных материалов. Система искала релевантные фрагменты, передавала
+            их в LLM как контекст и формировала понятный ответ.
+          </p>
+          <div class="result-row">
+            <span>Что важно</span>
+            <p>RAG-подход, работа с контекстом, снижение галлюцинаций, интеграция LLM через API.</p>
+          </div>
+          <ul class="tag-list" aria-label="Технологии проекта">
+            <li>Python</li>
+            <li>LLM API</li>
+            <li>RAG</li>
+            <li>Embeddings</li>
+            <li>Prompt Engineering</li>
+          </ul>
+        </article>
+
+        <article class="project-card accent-blue">
+          <div class="project-meta">Work project / AI Agent / Documents</div>
+          <h3>AI-агент для поиска документов и заполнения шаблонов</h3>
+          <p>
+            Рабочий проект внутреннего ассистента, который ускорял работу с документами: находил нужные
+            файлы и справочные материалы по запросу пользователя, извлекал релевантные данные и помогал
+            заполнять документы по заранее подготовленным шаблонам.
+          </p>
+          <div class="result-row">
+            <span>Что важно</span>
+            <p>Agent workflow на LangGraph: маршрутизация шагов, поиск контекста, вызов инструментов и контроль итогового результата.</p>
+          </div>
+          <ul class="tag-list" aria-label="Технологии проекта">
+            <li>Python</li>
+            <li>LangGraph</li>
+            <li>LLM API</li>
+            <li>RAG</li>
+            <li>Document parsing</li>
+            <li>Templates</li>
+          </ul>
+        </article>
+
+        <article class="project-card accent-amber">
+          <div class="project-meta">Backend / Geo / API</div>
+          <h3>TerraRun — мобильное приложение с геймификацией пробежек</h3>
+          <p>
+            Pet-проект с backend API для обработки беговых активностей, геоданных, турниров и лидербордов.
+            Проект показывает системное мышление: работа с доменной логикой, интеграциями, тестами и данными.
+          </p>
+          <div class="result-row">
+            <span>Что важно</span>
+            <p>Опыт проектирования API и обработки данных полезен для внедрения LLM в реальные продукты.</p>
+          </div>
+          <ul class="tag-list" aria-label="Технологии проекта">
+            <li>ASP.NET</li>
+            <li>PostgreSQL</li>
+            <li>REST API</li>
+            <li>Unit Tests</li>
+            <li>Geo data</li>
+          </ul>
+        </article>
+
+        <article class="project-card accent-violet">
+          <div class="project-meta">LLM Quality / Testing / Evaluation</div>
+          <h3>Пайплайн оценки качества LLM-ответов</h3>
+          <p>
+            Общая рабочая зона вокруг тестирования AI-сценариев: сбор тестовых запросов, логирование ответов,
+            разбор ошибок, проверка галлюцинаций, соблюдения формата и релевантности найденного контекста.
+            Такой пайплайн помогал не оценивать модель «на глаз», а улучшать промпты и базу знаний по фактам.
+          </p>
+          <div class="result-row">
+            <span>Что важно</span>
+            <p>Оценка качества, тестовые наборы, анализ ошибок, контроль structured output и стабильности ответов.</p>
+          </div>
+          <ul class="tag-list" aria-label="Технологии проекта">
+            <li>Python</li>
+            <li>Pytest</li>
+            <li>LLM Eval</li>
+            <li>Logging</li>
+            <li>JSON validation</li>
+            <li>Prompt tests</li>
+          </ul>
+        </article>
+
+        <article class="project-card accent-red">
+          <div class="project-meta">Automation / CI / Bot</div>
+          <h3>Telegram-бот для автоматизации CI-процессов</h3>
+          <p>
+            Прототип бота для автоматизации инженерных действий: работа с репозиториями, pull requests,
+            запуск тестов и сбор логов. Такой опыт близок к tool calling: модель или ассистент может быть
+            интерфейсом к внешним инструментам.
+          </p>
+          <div class="result-row">
+            <span>Что важно</span>
+            <p>Понимание сценариев, где ассистент не только отвечает текстом, но и запускает действия.</p>
+          </div>
+          <ul class="tag-list" aria-label="Технологии проекта">
+            <li>Python</li>
+            <li>Telegram Bot</li>
+            <li>Git</li>
+            <li>CI/CD</li>
+            <li>Logs</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading compact">
+        <p class="eyebrow">Технологии</p>
+        <h2 id="skills-title">Стек под AI/Prompt Engineering</h2>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-group">
+          <h3>AI & LLM</h3>
+          <p>Prompt Engineering, RAG, LLM API, LangChain, LangGraph, embeddings, vector search, vector databases, structured output, function calling.</p>
+        </div>
+        <div class="skill-group">
+          <h3>Python Backend</h3>
+          <p>Python, FastAPI, Asyncio, Pydantic, Pytest, Django, REST API, WebSockets.</p>
+        </div>
+        <div class="skill-group">
+          <h3>Data & Tools</h3>
+          <p>PostgreSQL, MySQL, vector DB / pgvector, Docker, Git, CI/CD, логирование, разметка тестовых примеров, анализ качества.</p>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="footer">
+    <span>Александр Балашов</span>
+    <span>Python Developer / AI & Prompt Engineering</span>
+    <span>Telegram: @s_balashov_tg</span>
+  </footer>
+</body>
+</html>
+
+
