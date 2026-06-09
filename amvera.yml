@@ -1,0 +1,13 @@
+meta:
+  environment: python
+  toolchain:
+    name: pip
+    version: "3.11"
+build:
+  requirementsPath: test2/requirements.txt
+  useCache: true
+run:
+  persistenceMount: /data
+  scriptName: test2/app.py
+  containerPort: 80
+  servicePort: 80
